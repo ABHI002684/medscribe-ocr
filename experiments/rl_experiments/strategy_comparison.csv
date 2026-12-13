@@ -1,0 +1,5 @@
+strategy,reward,accuracy,review_rate,accept_count,lexicon_count,review_count
+always_accept,313.0,0.6760404949381328,0.0,889,0,0
+always_lexicon,36.25,0.5736782902137233,0.0,0,889,0
+always_review,222.25,1.0,1.0,0,0,889
+learned_policy,297.25,0.9595050618672666,0.7795275590551181,195,1,693
